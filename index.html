@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unathi Vellah · Software Developer</title>
+  <meta name="description" content="Unathi Vellah is a software developer who builds mobile and web applications, and is open to work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <a class="wordmark" href="#top">Unathi Vellah<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <span class="open-badge">Open to work</span>
+        <h1>Hi, I'm Unathi.</h1>
+        <p class="lede">I'm a software developer. I build <em>mobile applications</em> and <em>web applications</em> that make a real difference for the people who use them.</p>
+        <div class="hero-links">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="photo photo-portrait">
+        <img src="img/portrait.webp" alt="Portrait of Unathi Vellah">
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="prose">
+          <p>In primary school I was introduced to Scratch, and I loved making games with it. I didn't know it yet, but I was already coding. In high school I became interested in computer science and learnt HTML, building my first web pages, and I've been building ever since.</p>
+          <p>From 2024 to 2026 I studied at Emeris and completed my Bachelor of Computer and Information Sciences in Application Development, with a distinction in every module. I enjoy the whole journey of a product: designing the data, writing the backend, and polishing the screens people actually tap on.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Degree</dt><dd>Bachelor of Computer and Information Sciences in Application Development</dd></div>
+          <div><dt>Studied at</dt><dd>Emeris, 2024 to 2026</dd></div>
+          <div><dt>Languages</dt><dd>C#, Kotlin, Java, Python, SQL, HTML &amp; CSS</dd></div>
+          <div><dt>Tools</dt><dd>Android Studio, ASP.NET Core, Firebase, MongoDB, Azure, Docker, Postman</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2>Selected projects</h2>
+
+      <aside class="org-note">
+        <h3>Built for Philisa Abafazi Bethu</h3>
+        <p>My team, Kantu, and I built a website and an Android app for Philisa Abafazi Bethu, a community organisation in Cape Town. The name means "heal our women". The organisation was founded in 2009 and started as a small feeding scheme in a church hall. Today it supports women, children and families in Lavender Hill, Steenberg and the surrounding Cape Flats communities. Its work covers:</p>
+        <ul>
+          <li>food security</li>
+          <li>support for survivors of gender-based violence</li>
+          <li>youth development</li>
+          <li>child welfare</li>
+          <li>care for older people</li>
+        </ul>
+        <p>It serves more than 14,000 families every year. Our two apps make it easier for people to ask for help and for volunteers to give it.</p>
+        <div class="org-gallery">
+          <figure>
+            <img src="img/philisa-team.webp" alt="Team Kantu standing together at the Philisa Abafazi Bethu showcase" loading="lazy">
+            <figcaption>Team Kantu at our project showcase</figcaption>
+          </figure>
+          <figure>
+            <img src="img/philisa-banner.webp" alt="Philisa Abafazi Bethu Women Center SA banner next to a shirt reading 'GBVF is a national disaster'" loading="lazy">
+            <figcaption>Standing against gender-based violence</figcaption>
+          </figure>
+        </div>
+      </aside>
+
+      <article class="project">
+        <figure class="photo">
+          <img src="img/philisa-stand.webp" alt="Our showcase stand with the Help Centre open on a laptop, a project poster and purple ribbons" loading="lazy" style="object-position: 50% 30%">
+        </figure>
+        <div class="project-text">
+          <p class="kicker">Web app · Team Kantu · 2026</p>
+          <h3>Philisa Abafazi Bethu: Help Centre</h3>
+          <p>A public website my team and I built for Philisa Abafazi Bethu. Community members can ask for support or send a message without creating an account. Staff sign in to a protected area to manage requests by urgency. It's available in English, isiXhosa and Afrikaans. Its REST API also serves the Android app.</p>
+          <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>PostgreSQL</li><li>Docker</li></ul>
+          <p class="project-link"><a href="https://philisa-abafazi-bethu-web.onrender.com/" target="_blank" rel="noopener">Visit the live site ↗</a></p>
+        </div>
+      </article>
+
+      <article class="project project-flip">
+        <figure class="photo">
+          <img src="img/philisa-frame.webp" alt="Unathi holding a '#Hands to heal, not to harm' photo frame at the Philisa Abafazi Bethu stand" loading="lazy" style="object-position: 40% 50%">
+        </figure>
+        <div class="project-text">
+          <p class="kicker">Android app · Team Kantu · 2026</p>
+          <h3>Philisa Abafazi Bethu: Volunteers</h3>
+          <p>An Android app we built for the organisation's volunteers. Volunteers can:</p>
+          <ul class="feature-list">
+            <li>sign up with email or Google</li>
+            <li>join and leave activities</li>
+            <li>track their hours</li>
+            <li>get reminders</li>
+          </ul>
+          <p>Staff use it to post activities and announcements and to see who's coming. It's available in English, isiXhosa and Afrikaans.</p>
+          <ul class="tags"><li>Kotlin</li><li>Firebase</li></ul>
+          <p class="project-link"><a href="https://pab-volunteers.web.app/" target="_blank" rel="noopener">Download the Android app ↗</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <figure class="photo">
+          <img src="img/campuscart.webp" alt="Three CampusCart screens: sign in, home search and categories" loading="lazy">
+        </figure>
+        <div class="project-text">
+          <p class="kicker">Android app · University · 2026</p>
+          <h3>CampusCart</h3>
+          <p>A native Android marketplace where university students buy, sell and swap second-hand items, from textbooks to dorm furniture. Features include:</p>
+          <ul class="feature-list">
+            <li>Google sign-in</li>
+            <li>Fingerprint and face unlock</li>
+            <li>Search by distance from campus</li>
+            <li>Saved searches with match alerts</li>
+            <li>Private contact requests</li>
+            <li>Full offline mode that syncs when you're back online</li>
+          </ul>
+          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Firebase</li><li>Room</li></ul>
+        </div>
+      </article>
+
+      <p class="more-link">There are more projects on my <a href="https://github.com/UnathiVellah" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" class="section">
+      <h2>Academic achievements</h2>
+      <div class="cards">
+        <div class="card">
+          <p class="card-big">Top 15%</p>
+          <h3>Golden Key</h3>
+          <p>Invited to the Golden Key International Honour Society for academic excellence. <!-- add year --></p>
+        </div>
+        <div class="card">
+          <p class="card-big">85%</p>
+          <h3>Graduating average</h3>
+          <p>I'm graduating with an average mark of 85% across all 24 modules of my degree.</p>
+        </div>
+        <div class="card">
+          <p class="card-big">100%</p>
+          <h3>Distinctions throughout</h3>
+          <p>I earned a distinction in every module of my degree.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's work together</h2>
+      <p class="intro">I'm open to work: full-time roles, internships and freelance projects in mobile and web development.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:unathipv@gmail.com">unathipv@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/unathi-vellah-770519301/" target="_blank" rel="noopener">Unathi Vellah</a></li>
+        <li><span>GitHub</span><a href="https://github.com/UnathiVellah" target="_blank" rel="noopener">github.com/UnathiVellah</a></li>
+        <li><span>CV</span><a href="Unathi-Vellah-CV.pdf">Curriculum vitae (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed and built by Unathi Vellah · 2026</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>
